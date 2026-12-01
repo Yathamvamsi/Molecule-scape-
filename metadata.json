@@ -1,0 +1,6 @@
+{
+  "name": "MoleculeScape AI Studio",
+  "description": "Deep Learning-Based Molecular Representation and Novel Compound Property Prediction platform for academic research and compound analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
