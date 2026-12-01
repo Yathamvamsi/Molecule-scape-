@@ -21,9 +21,13 @@ export default defineConfig(() => {
           const distAssets = path.resolve(distDir, 'src/assets');
 
           if (fs.existsSync(distDir) && fs.existsSync(srcAssets)) {
-            fs.cpSync(srcAssets, distAssets, {
-              recursive: true,
-              force: true,
+  fs.mkdirSync(distAssets, { recursive: true });
+
+  fs.cpSync(srcAssets, distAssets, {
+    recursive: true,
+    force: true,
+  });
+}
             });
           }
         },
